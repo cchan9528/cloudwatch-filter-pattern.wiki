@@ -1,4 +1,4 @@
-
+# Using metric filters to match terms and extract values from JSON log events
 I checked manually in console under
 CWLogs > Log Groups > Actions > Create Metric Filter
 
